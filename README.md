@@ -20,5 +20,6 @@ Use your knowledge of object-oriented programming and class structure and design
 ![UML Diagram for my project](UMLDiagram.png)
 
 ## Description
+My project is a Beauty Salon. This includes hairstyles, makeup, and the overall makeover. I chose this topic because it was a simple topic and compared to previous ideas,establishing what each class would have was easier. I got this idea from the lists given on schoology.  Makeover is the superclass and the subclasses are MakeupStylist and Hairstylist. The program's output is  to print the type of service, stylist and price. 
 
-Write a description of your project here. Include what your store you made, and why you chose this topic. In your description, include as many vocab words from our class to explain how you represented the item/service from your store. If you have user input, explain how the user will interact with your store such as which questions are prompted to the user, what response is your program expecting, and how that is used to output information for your store in the console.
+
